@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "podcastai",
+  "version": "1.0.0",
+  "description": "Search podcast transcripts, create Shorts and track episode downloads.",
+  "author": {
+    "name": "PodcastAI",
+    "url": "https://podcastai.com",
+    "email": "help@podcastai.com"
+  },
+  "homepage": "https://podcastai.com/mcp",
+  "license": "MIT",
+  "keywords": ["podcast", "transcripts", "show-notes", "shorts", "analytics"]
+}
